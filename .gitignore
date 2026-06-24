@@ -1,0 +1,11 @@
+# Dependency directories
+node_modules/
+
+# Environment variables
+.env
+
+# Uploaded files (biarkan folder lokal tetap bersih di GitHub)
+uploads/
+
+# OS generated files
+.DS_Store
